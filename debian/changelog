@@ -2,7 +2,7 @@ libnvidia-nscq-580 (580.196.11-0ubuntu0.20.04.1) focal; urgency=medium
 
   * New upstream version 580.196.11 (LP: #2191478)
 
- -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 11:25:54 -0600
+ -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 17:09:36 -0600
 
 libnvidia-nscq-580 (580.196.07-0ubuntu0.20.04.1) focal; urgency=medium
 
