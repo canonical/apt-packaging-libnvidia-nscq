@@ -34,7 +34,7 @@ Standards-Version: 4.1.4
 Package: libnvidia-nscq-620
 Architecture: amd64 arm64
 Depends:
- nvidia-kernel-common-620-server-620.70.06 [!i386],
+ nvidia-kernel-common-620-server-620.70.10 [!i386],
  ${misc:Depends}, ${shlibs:Depends}
 Provides: libnvidia-nscq, nscq
 Replaces: libnvidia-nscq
